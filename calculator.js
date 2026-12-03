@@ -28,6 +28,9 @@ function divide(a, b) {
 
     return a / b;
 }
+function percentage(a) {
+    return a / 100;
+}
 
 function operate(a, operator, b) {
 
